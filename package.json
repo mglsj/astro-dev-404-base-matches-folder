@@ -1,0 +1,1 @@
+{ "name": "route-guard-base-repro", "type": "module", "private": true, "scripts": { "dev": "astro dev", "build": "astro build" }, "dependencies": { "astro": "7.5.4" } }

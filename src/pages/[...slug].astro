@@ -1,0 +1,10 @@
+---
+export const getStaticPaths = () => [
+	{ params: { slug: undefined } },
+	{ params: { slug: "guide.pdf" } },
+	{ params: { slug: "other.pdf" } },
+];
+---
+
+<h1>Page for {Astro.params.slug ?? "home"}</h1>
+<a href="/docs/guide.pdf/">guide.pdf</a> <a href="/docs/other.pdf/">other.pdf</a>
